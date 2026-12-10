@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (deftheme liquidcarbontransparentinverse
   "liquidcarbontransparentinverse-inspired color theme for Emacs.")
 

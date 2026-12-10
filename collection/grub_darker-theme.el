@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (deftheme grub_darker
   "grub_darker-inspired color theme for Emacs.")
 

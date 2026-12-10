@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (deftheme builtin_solarized_dark
   "builtin_solarized_dark-inspired color theme for Emacs.")
 
